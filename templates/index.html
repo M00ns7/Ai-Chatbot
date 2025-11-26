@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chatbot</title>
+    <!-- links css file to add styling to web page-->
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+    <div id="chat-container">
+
+
+
+
+        <div id="chat-box"></div>
+        <div id="input-area">
+            <label for="userInput"></label><input id="userInput" type="text" placeholder="Type something..."/>
+            <button onclick="sendMessage()">Send</button>
+        </div>
+
+    </div>
+
+
+    <!-- Linking chat.js file -->
+    <script src="{{ url_for('static', filename='chat.js') }}"></script>
+</body>
+</html>
